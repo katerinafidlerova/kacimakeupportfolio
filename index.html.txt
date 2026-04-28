@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kateřina Fidlerová</title>
+
+<!-- FONTY -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #fff6f8;
+    color: #333;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+    background-color: #ffdce2;
+}
+
+nav a {
+    text-decoration: none;
+    color: #444;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #d6336c;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: #ffe8ec;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+/* SECTIONS */
+section {
+    max-width: 900px;
+    margin: auto;
+    padding: 60px 20px;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    color: #d6336c;
+    margin-bottom: 20px;
+}
+
+/* ABOUT */
+.about img {
+    width: 200px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+/* GALLERY */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.gallery img {
+    width: 30%;
+    border-radius: 10px;
+}
+
+/* SERVICES */
+ul {
+    line-height: 1.8;
+}
+
+/* PRICING */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td, th {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* CONTACT */
+.contact p {
+    margin: 5px 0;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #ffdce2;
+    margin-top: 40px;
+}
+</style>
+
+</head>
+
+<body>
+
+<nav>
+    <a href="#home">Domů</a>
+    <a href="#about">O mně</a>
+    <a href="#gallery">Fotografie</a>
+    <a href="#services">Služby</a>
+    <a href="#pricing">Ceník</a>
+    <a href="#contact">Kontakt</a>
+</nav>
+
+<section class="hero" id="home">
+    <h1>KATEŘINA FIDLEROVÁ</h1>
+    <p>Make-up Artist</p>
+</section>
+
+<section id="about" class="about">
+    <h2>O mně</h2>
+    <p>
+        Jmenuji se Kateřina Fidlerová, je mi 25 let a líčení se věnuji již několik let.
+        Jsem profesionální make-up artist, která miluje krásu, detail a kreativitu.
+    </p>
+    <p>
+        Studovala jsem Pražskou konzervatoř, ale postupně mě více oslovil svět kosmetiky,
+        ve kterém jsem našla svou vášeň i budoucnost.
+    </p>
+    <p>
+        Mým snem je jednou vytvořit vlastní značku make-upu a sdílet svou tvorbu s celým světem.
+    </p>
+
+    <img src="tvoje-fotka.jpg" alt="Moje fotka">
+</section>
+
+<section id="gallery">
+    <h2>Fotografie</h2>
+    <p>Toto jsou mé práce…</p>
+
+    <div class="gallery">
+        <img src="makeup1.jpg">
+        <img src="makeup2.jpg">
+        <img src="makeup3.jpg">
+    </div>
+</section>
+
+<section id="services">
+    <h2>Služby</h2>
+    <ul>
+        <li>Denní líčení</li>
+        <li>Večerní líčení</li>
+        <li>Svatební make-up</li>
+        <li>Plesové líčení</li>
+        <li>Foto make-up</li>
+        <li>Make-up na speciální příležitosti</li>
+        <li>Kurz líčení</li>
+    </ul>
+</section>
+
+<section id="pricing">
+    <h2>Ceník</h2>
+    <table>
+        <tr><th>Služba</th><th>Cena</th></tr>
+        <tr><td>Denní líčení</td><td>800 Kč</td></tr>
+        <tr><td>Večerní líčení</td><td>1200 Kč</td></tr>
+        <tr><td>Svatební make-up</td><td>2000 Kč</td></tr>
+        <tr><td>Plesové líčení</td><td>1000 Kč</td></tr>
+        <tr><td>Kurz líčení</td><td>1500 Kč</td></tr>
+    </table>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Kontakt</h2>
+    <p>Email: katerina.makeup@email.cz</p>
+    <p>Telefon: +420 777 123 456</p>
+    <p>Instagram: @katerina_makeup</p>
+</section>
+
+<footer>
+    <p>© 2026 Kateřina Fidlerová</p>
+</footer>
+
+</body>
+</html>
